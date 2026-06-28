@@ -134,7 +134,7 @@ class Program
             dayName = "Wednesday";
             break;
             case 4:
-            dayName = "Theursday";
+            dayName = "Thursday";
             break;
             case 5:
             dayName = "Friday";
